@@ -1,124 +1,65 @@
-# 🏨 Hostel Management System in C
+# Hostel Management System (C)
 
-A simple console-based **Hostel Management System** developed in **C language**. This project allows users to manage hostel room allocations, track student details, and monitor room availability efficiently.
+A console-based hostel management system written in C as a first-semester university project. It manages room allocation for a 100-room hostel: allocating rooms to students, viewing occupancy, and freeing rooms — all through a menu-driven interface.
 
-## 📚 About This Project
+> Note: the source file is named `1st Semester Project.cpp`, but the code itself is written in C style (`stdio.h`, `struct`, `printf`/`scanf`). It compiles cleanly with g++ as shown below.
 
-This system is designed using basic C programming concepts such as:
+## Features
 
-* Structures
-* Arrays
-* Functions
-* Conditional statements
-* Loops
+- Show total, occupied and vacant room counts (100 rooms)
+- Allocate a room to a student (ID, name, age) with validation for invalid or already-occupied rooms
+- View details of a specific room
+- View the status of all rooms (occupied / vacant)
+- Deallocate (free) a room
 
-It simulates a real-world hostel environment where rooms can be allocated, viewed, and deallocated.
+## Tech Stack
 
+- **Language:** C (compiled with g++ due to the `.cpp` file extension)
+- **Concepts:** Structures (`struct Student`, `struct Room`), arrays of structs, functions, loops, conditionals, menu-driven console I/O
+- **Compiler:** g++ / GCC
 
-## 🚀 Features
+## Project Structure
 
-* 📊 Show total, occupied, and vacant rooms
-* 🏠 Allocate room to a student
-* 🔍 View details of a specific room
-* 📋 View all rooms status
-* ❌ Deallocate (free) a room
-* 🧾 Store student information (ID, Name, Age)
-
-
-## 🧠 Concepts Used
-
-* Structures (`struct Student`, `struct Room`)
-* Arrays (to manage multiple rooms)
-* Functions (modular programming)
-* Input/Output handling
-* Menu-driven program
-
----
-
-## 🧪 Functionality Overview
-
-### 🔹 Room Initialization
-
-* All rooms are initialized as vacant at the start.
-
-### 🔹 Room Allocation
-
-* User enters room number and student details.
-* Room is marked as occupied.
-
-### 🔹 View Room
-
-* Displays student details if room is occupied.
-
-### 🔹 View All Rooms
-
-* Displays status of all rooms (Occupied/Vacant).
-
-### 🔹 Deallocation
-
-* Removes student from room and marks it vacant.
-
-## 📁 Project Structure
-
-```id="q8k2mz"
+```
 Hostel-Management-System/
-│
-├── hostel.c      # Main source code
-└── README.md     # Documentation
+├── 1st Semester Project.cpp   # Complete source code (C-style)
+└── README.md
 ```
 
-## ⚙️ How to Run
+## How to Compile & Run
 
-1. Install a C compiler (GCC recommended)
+```bash
+git clone https://github.com/Daimx1214/Hostel-Management-System.git
+cd Hostel-Management-System
 
-2. Compile the program:
-
-```id="z1x9cn"
-gcc hostel.c -o hostel
-```
-
-3. Run the program:
-
-```id="b7m4qp"
+g++ "1st Semester Project.cpp" -o hostel
 ./hostel
 ```
 
+On Windows, run `hostel.exe` instead of `./hostel`.
 
-## 🎯 Purpose
+## How It Works
 
-* Practice C programming fundamentals
-* Understand struct-based data management
-* Build logic for real-world applications
+All 100 rooms start vacant. From the menu you can check occupancy, allocate a room by entering the room number and student details, inspect any room, list every room's status, or deallocate a room to mark it vacant again. Data is kept in memory for the session (no file persistence yet).
 
-## 🌱 Learning Outcome
+## Learning Outcomes
 
-After working on this project, you will be able to:
+- Modelling real-world entities (student, room) with structures
+- Managing collections of records with arrays of structs
+- Building a validated, menu-driven console application
 
-* Use structures effectively
-* Manage data using arrays
-* Build menu-driven applications
-* Handle real-world problem logic
+## Possible Extensions
 
-## 🔮 Future Improvements
+- File handling to save/load allocations between runs
+- Search student by ID
+- Update student details
+- Password-protected admin access
 
-* File handling (save/load data)
-* Search student by ID
-* Update student details
-* Add password authentication
-* GUI version
+## Author
 
-## 📜 License
+**Daim Ali** — BS Computer Science student at MNS University of Agriculture, Multan, focused on .NET development, problem solving and software engineering.
 
-This project is open-source and available under the MIT License.
-
-## 💡 Author
-
-Daim Ali
-
-## ⭐ Support
-
-If you like this project, give it a star on GitHub.
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daim_Ali-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/daimx1214/)
+- Portfolio: https://daim-portfolio-wine.vercel.app
+- LinkedIn: https://www.linkedin.com/in/daimx1214
+- Fiverr: https://www.fiverr.com/daimx1214
+- Email: daimx1214@gmail.com
